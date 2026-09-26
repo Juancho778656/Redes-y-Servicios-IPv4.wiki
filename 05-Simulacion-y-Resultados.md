@@ -22,9 +22,11 @@ Sesión Telnet exitosa contra 172.22.9.2 (SW1_Intranet, VLAN 99 Native_Mgmt), mo
 
 ## 5.4 DNS + Web
 
-Resolución de `jdcr.net` y carga de la página del Web_Server (203.0.118.2, HTTP puerto 80) vía DNS_Server (203.0.118.3):
+Resolución de `jdcred.net` y carga de la página del Web_Server (203.0.118.2, HTTP puerto 80) vía DNS_Server (203.0.118.3).
 
-![Web y DNS jdcr.net](images/web-dns-jdcr-net.png)
+> **Nota:** la captura actual (abajo) muestra la página cuando el dominio aún era `jdcr.net` y listaba solo 2 integrantes — corresponde al período en que Ethian Daniel White Ortiz estaba temporalmente fuera del equipo. Queda pendiente reemplazarla por una nueva captura una vez se actualice el Web_Server/DNS_Server en Packet Tracer al dominio `jdcred.net` con los 3 integrantes.
+
+![Web y DNS (evidencia histórica, jdcr.net)](images/web-dns-jdcr-net.png)
 
 ## 5.5 Conexión de clientes inalámbricos — no fue posible
 

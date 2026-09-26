@@ -2,7 +2,7 @@
 
 **Curso:** Redes y Comunicación de Datos 2026-2
 **Equipo:** 6 (X = 6)
-**Integrantes:** Juan David Gualteros Plazas, Camal Rafael Redondo Nessi
+**Integrantes:** Juan David Gualteros Plazas, Camal Rafael Redondo Nessi, Ethian Daniel White Ortiz
 
 ## Índice
 
@@ -19,4 +19,4 @@
 
 Red SOHO con salida a Internet vía dos proveedores simulados (ISP_BOG, ISP_NET, ISP_TX), tres switches de intranet (SW1/SW2/SW3_Intranet) con 4 VLANs (Guest 35, Internal 80, Servers_TI 40, Native_Mgmt 99), un router de borde (R_SOHO) con NAT/PAT y subinterfaces 802.1Q, un segmento de servidores con IP pública (R_Servers, Web_Server, DNS_Server), y una WLAN gestionada por un WLC-3504 (WLC1) con AP LAP1.
 
-Dominio de servicios: **`jdcr.net`** (Web_Server 203.0.118.2, DNS_Server 203.0.118.3).
+Dominio de servicios: **`jdcred.net`** (iniciales de los 3 integrantes; Web_Server 203.0.118.2, DNS_Server 203.0.118.3).
