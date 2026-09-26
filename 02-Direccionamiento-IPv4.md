@@ -13,8 +13,6 @@ Orden de asignación VLSM (de mayor a menor número de hosts requeridos), para m
 3. VLAN 40 (Servers_TI, 254 hosts) → bloque /24
 4. VLAN 99 (Native_Mgmt, 254 hosts) → bloque /24
 
-> Nota: en la tabla final, Guest quedó en el primer /22 (172.22.0.0/22) e Internal en el segundo (172.22.4.0/22); el orden de asignación no altera el tamaño de bloque, solo qué subred recibe cada rango contiguo.
-
 ## 2.2 Tabla de subneteo
 
 | VLAN | Nombre | Hosts req. | Red | Máscara | Rango útil | Broadcast | Gateway |

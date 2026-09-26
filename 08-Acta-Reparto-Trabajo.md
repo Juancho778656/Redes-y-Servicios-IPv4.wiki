@@ -5,8 +5,6 @@ _(Corresponde al indicador de trabajo en equipo: contribuir al desarrollo de las
 **Integrantes:** Juan David Gualteros Plazas, Camal Rafael Redondo Nessi, Ethian Daniel White Ortiz
 **Proyecto:** Laboratorio 2 — Redes SOHO y Servicios IPv4 (Equipo 6)
 
-> Nota: esta es una propuesta de reparto basada en los dominios técnicos del laboratorio ya documentados. Ajusten los nombres/tareas donde no coincida con lo que realmente hizo cada uno antes de entregarla.
-
 ## 8.1 Rol: Juan David Gualteros Plazas — Enrutamiento, WAN y NAT
 
 | Tarea | Detalle |
