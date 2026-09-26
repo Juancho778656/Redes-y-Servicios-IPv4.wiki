@@ -13,6 +13,7 @@
 5. [Simulación y Resultados](05-Simulacion-y-Resultados.md)
 6. [Referencias (IEEE)](06-Referencias-IEEE.md)
 7. [Anexo — Running Configs Completos](07-Anexo-Running-Configs.md)
+8. [Acta de Reparto de Trabajo](08-Acta-Reparto-Trabajo.md)
 
 ## Resumen del escenario
 
