@@ -22,4 +22,6 @@ Formato de cita en texto: `[n]`. Insertar el marcador correspondiente en las dem
 
 [9] T. A. Limoncelli, C. J. Hogan, and S. R. Chalup, *The Practice of System and Network Administration*, 3rd ed. Boston, MA: Addison-Wesley, 2016.
 
-> Nota: revisar y completar la sección/página de estas normas donde aplique en el texto (ej. citar [5] al hablar de VLANs/troncales, [6] al hablar del WLC/AP, [1]-[3] en la sección de servicios y validación).
+[10] Anthropic, "Claude (Claude Code)," large language model, used for: consolidación de configuraciones, redacción de la wiki de documentación (secciones 1–7) y organización de evidencia técnica del laboratorio, 2026. [Online]. Available: https://www.anthropic.com/claude-code
+
+> Nota: revisar y completar la sección/página de estas normas donde aplique en el texto (ej. citar [5] al hablar de VLANs/troncales, [6] al hablar del WLC/AP, [1]-[3] en la sección de servicios y validación, [10] en la declaración de uso de IA que pida el profesor).
