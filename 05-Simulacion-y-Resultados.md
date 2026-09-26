@@ -28,10 +28,6 @@ Resolución de `jdcred.net` (barra de URL) y carga de la página del Web_Server 
 
 > **Nota:** el título dentro de la página aún dice "Bienvenidos a jdcr.net" — es texto estático del HTML del Web_Server que quedó del dominio anterior y no se actualizó junto con el registro DNS; la resolución real (URL, DNS) sí corresponde a `jdcred.net`.
 
-Evidencia histórica previa (cuando el equipo era de 2 integrantes y el dominio era `jdcr.net`):
-
-![Web y DNS (evidencia histórica, jdcr.net)](images/web-dns-jdcr-net.png)
-
 ## 5.5 Conexión de clientes inalámbricos — no fue posible
 
 Se intentó asociar los clientes inalámbricos (Smartphone0 → SSID Guest_E6/VLAN 35, Tablet PC0 → SSID Internal_E6/VLAN 80, Laptop0 → SSID TIStaff_E6/VLAN 40) al AP LAP1 gestionado por WLC1.
